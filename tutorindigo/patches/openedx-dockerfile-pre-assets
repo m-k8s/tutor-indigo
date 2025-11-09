@@ -1,0 +1,19 @@
+# Copy Indigo theme custom translations
+COPY --chown=app:app indigo-translations/indigo-translations /openedx/indigo-translations
+
+# Merge Indigo translations with existing edx-platform translations
+RUN if [ -f /openedx/indigo-translations/fr_CA/LC_MESSAGES/indigo.po ]; then \
+        mkdir -p /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES && \
+        if [ -f /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.po ]; then \
+            msgcat --use-first \
+                /openedx/indigo-translations/fr_CA/LC_MESSAGES/indigo.po \
+                /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.po \
+                -o /tmp/merged-fr_CA.po && \
+            mv /tmp/merged-fr_CA.po /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.po; \
+        else \
+            cp /openedx/indigo-translations/fr_CA/LC_MESSAGES/indigo.po \
+                /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.po; \
+        fi && \
+        msgfmt /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.po \
+            -o /openedx/edx-platform/conf/locale/fr_CA/LC_MESSAGES/django.mo; \
+    fi

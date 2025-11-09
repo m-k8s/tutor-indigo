@@ -1,0 +1,56 @@
+# Translations for Tutor Indigo theme
+# Copyright (C) 2024 Edly
+# This file is distributed under the same license as the tutor-indigo package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tutor-indigo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-09 00:00+0000\n"
+"PO-Revision-Date: 2025-11-09 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: French (Canada)\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Tutor Indigo theme translations
+#: themes/indigo/lms/templates/courseware/course_about.html:155
+msgid "Course Summary"
+msgstr "Résumé du cours"
+
+#: themes/indigo/lms/templates/courseware/course_about.html:88
+msgid "Already Enrolled"
+msgstr "Déja Inscrit"
+
+#: themes/indigo/lms/templates/courseware/courses.html:42
+msgid "Unlock Your Potential: Discover New Courses Today!"
+msgstr "Libérez votre potentiel : Découvrez de nouveaux cours aujourd'hui !"
+
+#: themes/indigo/lms/templates/courseware/courses.html:43
+msgid "Explore a world of knowledge and enhance your skills with our diverse range of courses"
+msgstr "Explorez un monde de connaissances et améliorez vos compétences avec notre gamme diversifiée de cours"
+
+#: themes/indigo/lms/templates/courseware/courses.html:53
+msgid "Filters"
+msgstr "Filtres"
+
+#: themes/indigo/lms/templates/courseware/courses.html:78
+msgid "Search"
+msgstr "Rechercher"
+
+#: themes/indigo/lms/templates/header/theme-toggle-button.html:9
+msgid "Switch to Dark Mode"
+msgstr "Passer en mode sombre"
+
+#: themes/indigo/lms/templates/footer.html:32
+#: themes/indigo/lms/templates/footer.html:96
+msgid "Powered by:"
+msgstr "Propulsé par :"
+
+#: themes/indigo/lms/templates/footer.html:57
+#: themes/indigo/lms/templates/footer.html:121
+msgid "Copyrights ©{year}. All Rights Reserved."
+msgstr "Droits d'auteur ©{year}. Tous droits réservés."

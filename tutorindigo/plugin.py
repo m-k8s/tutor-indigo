@@ -50,6 +50,7 @@ hooks.Filters.ENV_TEMPLATE_TARGETS.add_items(
     [
         ("indigo", "build/openedx/themes"),
         ("indigo/env.config.jsx", "plugins/mfe/build/mfe"),
+        ("indigo-translations", "build/openedx/indigo-translations"),
     ],
 )
 
